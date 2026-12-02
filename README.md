@@ -1,40 +1,59 @@
-# Spanish Colors — CSS Selector Exercise
+<div align="center">
 
-A focused CSS exercise that styles a pre-built HTML page teaching Spanish color vocabulary. The HTML structure is fixed; all styling is applied purely through CSS using ID selectors, element selectors, and property targeting.
+# Spanish Colors — CSS Selector Precision Exercise
+
+**Semantic HTML5 & Targeted CSS Selector Vocabulary Page**
+
+<p align="center">
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-Selectors-1572B6?style=flat-square&logo=css3&logoColor=white)
+</p>
+
+</div>
+
+---
 
 ## Overview
 
-The page displays five Spanish color names — Rojo, Azul, Anaranjado, Verde, and Amarillo — each rendered in its corresponding color, accompanied by a color swatch image. The exercise reinforces CSS specificity rules by requiring ID-based selectors for individual heading colors.
+A clean front-end fundamentals repository teaching Spanish color vocabulary (`Rojo`, `Azul`, `Anaranjado`, `Verde`, `Amarillo`) using ID, class, and element CSS selectors.
+
+## Key Highlights
+
+- **Clean Separation of Concerns**: External stylesheet (`style.css`) targeting semantic headings and image swatches.
+- **Reference Assets Included**: Complete `assets/`, `goal.png`, and `solution/` comparison files.
 
 ## Tech Stack
 
-| Technology | Role |
-|---|---|
-| HTML5 | Pre-defined page structure |
-| CSS3 | All styling via selector targeting |
+| Layer | Technologies |
+| :--- | :--- |
+| **Core** | HTML5 & CSS3 Selectors |
 
-## Project Structure
+## Repository Structure
 
-```
+```text
 spanish-colors-exercise/
-├── index.html          — Page structure (not modified)
-├── style.css           — Exercise solution styles
-├── assets/images/      — Color swatch image files
-└── solution/           — Reference implementation
+├── README.md
+├── assets/
+├── goal.png
+├── index.html
+├── project_overview.md
+├── solution/
+├── style.css
+└── verify.txt
 ```
 
-## Getting Started
+## Quick Start
 
-Open `index.html` directly in any browser. No internet connection or build step required.
-
-## Key Concepts
-
-- `color` property for text coloring
-- `font-weight` normalization using element selectors
-- `width` and `height` on `<img>` elements via CSS
-- **ID selector** specificity (`#red`, `#blue`, etc.)
-- CSS cascade and specificity: understanding why ID selectors override element selectors
+```bash
+git clone https://github.com/SAPTARSHI-coder/spanish-colors-exercise.git
+cd spanish-colors-exercise
+open index.html
+```
 
 ---
-*Part of the Antigravity project collection — Saptarshi Sadhu*
-"# spanish-colors-exercise" 
+
+<div align="center">
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
+</div>
